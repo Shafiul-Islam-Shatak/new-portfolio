@@ -1,22 +1,33 @@
 import React, { useState } from "react";
 import EducationLoader from "./ui/EducationLoader";
 import { Star, Award, Calendar } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const EducationSection = () => {
   const [hoveredIndex, setHoveredIndex] = useState(null);
 
   const educationData = [
     {
-      degree: "Secondary School Certificate (SSC)",
-      school: "Natore Textile Institute",
+      degree: "Web Development Course with Jhankar Mahbub",
+      school: "Programming Hero",
       mascot: "📘",
-      achievements: ["GPA: 4.89", "Subject: Science"],
+      achievements: ["", "Stack: MERN"],
+      year: '2024',
+      certificate: 'https://drive.google.com/file/d/1jNFBfmd_7H2Nc-yw_SfkaGGqMa6WF6ix/view?usp=sharing'
+    },
+    {
+      degree: "B.Sc in CSE",
+      school: "University Of Scholars",
+      mascot: "📘",
+      achievements: ["CGPA: 3.56", "Subject: CSE"],
+      year: '2019-2024'
     },
     {
       degree: "Higher Secondary Certificate (HSC)",
-      school: "Dottopara Model Degree College",
+      school: "Kurmitola High School & College",
       mascot: "📗",
-      achievements: ["GPA: 4.25", "Subject: Arts"],
+      achievements: ["GPA: 4.33", "Subject: Science"],
+      year: '2018'
     },
   ];
 
@@ -27,11 +38,10 @@ const EducationSection = () => {
           {educationData.map((edu, index) => (
             <div
               key={index}
-              className={`relative group border-2 rounded-xl transition-all duration-500 ${
-                hoveredIndex === index
-                  ? "border-teal-500 shadow-lg transform scale-105"
-                  : "border-blue-400"
-              }`}
+              className={`relative group border-2 rounded-xl transition-all duration-500 ${hoveredIndex === index
+                ? "border-teal-500 shadow-lg transform scale-105"
+                : "border-blue-400"
+                }`}
               onMouseEnter={() => setHoveredIndex(index)}
               onMouseLeave={() => setHoveredIndex(null)}
             >
@@ -44,9 +54,9 @@ const EducationSection = () => {
                   <button className="w-2.5 h-2.5 bg-green-500 rounded-full transition-all hover:bg-green-600" />
                 </div>
 
-                <div className="mb-2 text-emerald-500 text-sm font-medium tracking-wide">
+                {/* <div className="mb-2 text-emerald-500 text-sm font-medium tracking-wide">
                   FEATURED EDUCATION
-                </div>
+                </div> */}
 
                 {/* Top section */}
                 <div className="flex items-start justify-between">
@@ -78,10 +88,15 @@ const EducationSection = () => {
                       >
                         <Award className="w-4 h-4" />
                         <span>{achievement}</span>
+
                       </div>
                     ))}
                   </div>
                 </div>
+                {
+                  edu.certificate &&
+                    <h1 className="text-teal-500 mt-5 italic underline"><Link to={edu?.certificate}>Certificate</Link></h1>
+                }
               </div>
             </div>
           ))}

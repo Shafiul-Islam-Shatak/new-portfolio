@@ -69,7 +69,6 @@ const SkillsSection = () => {
       color: "text-pink-400",
       skills: [
         "VS Code",
-        "Webpack",
         "Redux",
         "Firebase",
         "Vercel",
@@ -82,9 +81,7 @@ const SkillsSection = () => {
       color: "text-yellow-400",
       skills: [
         "UI Animation",
-        "SVG Animation",
-        "3D Modeling",
-        "Motion Graphics",
+        "Text Animation"
       ],
     },
   ];
