@@ -1,5 +1,4 @@
-import React from "react";
-import profileImage from "../assets/images/profile.png";
+
 
 const AboutMe = () => {
   return (
@@ -8,25 +7,12 @@ const AboutMe = () => {
         <div className="content max-w-2xl">
           <h2 className="text-[#4ECCA3] text-2xl font-bold mb-6">WHO I AM?</h2>
           <p className="text-lg leading-relaxed">
-            Hello! I’m Nazmul Hossain, a passionate JavaScript developer
-            specializing in creating innovative web solutions and user-friendly
-            interfaces. As the creator of the{" "}
-            <a className="text-[#4ECCA3] px-2" href="https://olova.js.org/">
-              OlovaJS
-            </a>{" "}
-            UI Framework, I’m dedicated to simplifying development workflows and
-            pushing the boundaries of JavaScript frameworks. My focus is on
-            making web development faster, easier, and accessible to all
-            developers. Currently, I’m expanding into backend development to
-            grow as a full-stack developer and create seamless, robust web
-            applications. I’m a lifelong learner and innovator, driven by a
-            desire to contribute to the developer community with new ideas and
-            tools that deliver real value.
+          Hi, I'm Shafiul Islam, a passionate MERN Stack Developer. I specialize in building dynamic and responsive web applications using MongoDB, Express, React, and Node.js. With a strong foundation in front-end and back-end development, I thrive on solving complex problems and creating seamless user experiences. Let's connect and build something amazing together!
           </p>
         </div>
         <div className="image-container">
           <img
-            src={profileImage}
+            src='https://i.ibb.co.com/dP9B1QF/pp.jpg'
             alt="Profile"
             className="w-72 h-72 rounded-lg object-cover shadow-lg"
           />

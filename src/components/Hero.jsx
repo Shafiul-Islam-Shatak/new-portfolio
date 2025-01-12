@@ -19,9 +19,8 @@ const AnimatedGrid = () => {
                 key={`v-${i}`}
                 className="relative h-full w-full border-r border-blue-500/10"
                 style={{
-                  animation: `gridPulse ${
-                    2 + Math.random() * 2
-                  }s ease-in-out infinite`,
+                  animation: `gridPulse ${2 + Math.random() * 2
+                    }s ease-in-out infinite`,
                   animationDelay: `${Math.random() * 2}s`,
                 }}
               />
@@ -33,9 +32,8 @@ const AnimatedGrid = () => {
                 key={`h-${i}`}
                 className="relative w-full h-full border-b border-blue-500/10"
                 style={{
-                  animation: `gridPulse ${
-                    2 + Math.random() * 2
-                  }s ease-in-out infinite`,
+                  animation: `gridPulse ${2 + Math.random() * 2
+                    }s ease-in-out infinite`,
                   animationDelay: `${Math.random() * 2}s`,
                 }}
               />
@@ -49,32 +47,28 @@ const AnimatedGrid = () => {
 
 export default function Hero() {
   const words = [
-    "Full-Stack Developer & UI/UX Enthusiast",
-    "JavaScript Developer & Creator of Olova.js",
-    "Learning MARN Stack",
-    "Linux & GitHub for DevOps Enthusiast",
+    "Jr.Full-Stack Developer",
+    "Jr. Web Developer",
+    "MARN Stack Developer",
+    "Jr. Front-End Developer",
+    "Learning NextJs & TypeScript"
   ];
 
   const [code] = useState(`
 const profile = {
-    name: 'Nazmul Hossain',
-    title: 'Full-Stack Developer | Cloud Enthusiast | Problem Solver',
+    name: 'Shafiul Islam Shatak',
+    title: 'Full-Stack Developer | Front-End Developer | MARN Stack Developer',
     skills: [
         'React', 'NextJS', 'Redux', 'Express',
-        'MySQL', 'MongoDB', 'Docker', 'AWS', 'TypeScript',
-        'GraphQL', 'Git', 'Linux', 'Discord Development'
-    ],
+         'MongoDB', 'Git', ],
     hardWorker: true,
     quickLearner: true,
-    problemSolver: true,
-    yearsOfExperience: 4, 
+    yearsOfExperience: 0-1yr, 
     hireable: function() {
         return (
             this.hardWorker &&
             this.problemSolver &&
-            this.skills.length >= 5 &&
-            this.yearsOfExperience >= 3
-        );
+            
     }
 };
   `);
@@ -121,7 +115,7 @@ const profile = {
                     I'm
                     <span className="typing-effect gradient-text">
                       {" "}
-                      Nazmul Hossain
+                      Shafiul Islam Shatak
                     </span>
                   </span>
                 </h1>
@@ -142,8 +136,7 @@ const profile = {
               {/* Description */}
               <div className="relative mb-8 sm:mb-12 max-w-xl">
                 <p className="text-base sm:text-xl text-gray-300/90 leading-relaxed">
-                  JavaScript lover 🚀 | OlovaJS creator 🔧 | Crafting frameworks
-                  and coding the future 💻✨
+                  Engar To learn 🚀 | Finding Solution 🔧 | Coding the future 💻✨
                 </p>
               </div>
 
@@ -151,12 +144,12 @@ const profile = {
               <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 animate__animated animate__fadeInUp animate__delay-2s">
                 {/* View Projects Button */}
                 <a
-                  href="https://github.com/seraprogrammer"
+                  href="https://github.com/Shafiul-Islam-Shatak"
                   className="group relative inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-500 to-teal-400 p-0.5 rounded-xl transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
                 >
                   <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-blue-500 group-hover:to-teal-400">
                     <span className="relative flex items-center justify-center gap-2 text-white font-medium">
-                      <span>Learn More</span>
+                      <span>My Github</span>
                       <i className="fas fa-arrow-right transform transition-all duration-300 group-hover:translate-x-1"></i>
                     </span>
                   </span>
@@ -164,7 +157,7 @@ const profile = {
 
                 {/* Contact Button */}
                 <a
-                  href="#"
+                  href="https://drive.usercontent.google.com/download?id=1jQDo0bx5gB9F0bYxQft9E0BVRpdcGvVH&export=download&authuser=0&confirm=t&uuid=54685520-ef27-43d1-99df-7d4d974d51af&at=AENtkXaCgOEGExMNnJWxGFo6Oka7:1732016401211"
                   className="group relative inline-flex items-center justify-center gap-3 p-0.5 rounded-xl bg-gradient-to-r from-gray-800 to-gray-700 transition-all duration-300 hover:scale-105 hover:shadow-[0_0_2rem_-0.5rem_#60A5FA]"
                 >
                   <span className="block w-full px-6 sm:px-8 py-3 sm:py-4 rounded-[11px] bg-gray-900 border border-gray-700/50 transition-all duration-300 group-hover:bg-gradient-to-r group-hover:from-gray-800 group-hover:to-gray-700">
