@@ -35,7 +35,6 @@ const SkillsSection = () => {
       skills: [
         "React",
         "Next.js",
-        "TypeScript",
         "Tailwind CSS",
         "HTML5",
         "CSS3",
@@ -47,24 +46,22 @@ const SkillsSection = () => {
       color: "text-green-400",
       skills: [
         "Node.js",
-        "Python",
-        "PostgreSQL",
         "MongoDB",
         "REST APIs",
-        "GraphQL",
+        "Express.jS"
       ],
     },
     {
       icon: Layout,
       title: "UI/UX Design",
       color: "text-purple-400",
-      skills: ["Figma", "Responsive Design", "Wireframing", "Prototyping"],
+      skills: ["Figma", "Responsive Design"],
     },
     {
       icon: Cloud,
       title: "Cloud & DevOps",
       color: "text-orange-400",
-      skills: ["AWS", "Docker", "CI/CD", "Kubernetes", "Git", "Linux"],
+      skills: ["Firebase" , "Vercel"],
     },
     {
       icon: Cpu,
@@ -72,13 +69,11 @@ const SkillsSection = () => {
       color: "text-pink-400",
       skills: [
         "VS Code",
-        "Jest",
         "Webpack",
         "Redux",
         "Firebase",
         "Vercel",
         "Vite",
-        "Vim",
       ],
     },
     {
