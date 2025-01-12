@@ -1,6 +1,7 @@
-import React from "react";
 import { Github, ExternalLink } from "lucide-react";
-import olova from "../assets/images/olova.png";
+import masalaManager from "../assets/images/masalaManager.jpg";
+import bestDeals from "../assets/images/bestDeals.jpg";
+import associatePulse from "../assets/images/associatePulse.jpg";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const MacOsButtons = () => (
@@ -14,22 +15,46 @@ const MacOsButtons = () => (
 const ProjectShowcase = () => {
   const projects = [
     {
-      title: "Olova! A Lightweight JavaScript Library",
+      title: "Multi-Vendor eCommerce Platform",
       description:
-        "Olova.js is a lightweight JavaScript library for building modern, reactive, and dynamic web applications. It features a simple, component-based architecture, enabling developers to create reusable and interactive UI elements with minimal code and overhead.",
-      tags: ["JavaScript", "Reactive", "Web Development"],
+        "The goal of this project is to build a robust and scalable Multi-Vendor eCommerce Platform that enables multiple vendors to sell their products, while buyers can browse, search, and purchase products from different vendors on a single platform. This platform aims to create an online marketplace where multiple vendors can manage their products independently, while the platform owner can oversee the entire system.By utilizing the MERN (MongoDB, Express, React, Node.js) stack, the platform will offer modern, efficient, and secure solutions for both vendors and customers. It will also integrate modern technologies such as Redux for state management.",
+      tags: ["ReactJS", "Noje.js", "MongoDB" , "Express.js" , "JWT" , "Firebase"],
       links: {
-        github: "https://github.com/olovajs/olova",
-        demo: "https://olova.js.org/",
+        github: "https://github.com/Shafiul-Islam-Shatak/Best-Deals",
+        demo: "https://best-deal-909.web.app",
       },
-      image: olova,
+      image: bestDeals,
+      featured: true,
+    },
+    {
+      title: "Local Food Sale and Purchase Platform",
+      description:
+        "This site is mainly a Restaurant Management system. User can upload their recipe / food . And user also can buy a food from this site. A user can see his order food list. He can delete and also update the cart. A food owner can also update his foods.",
+      tags: ["ReactJS", "Noje.js", "MongoDB" , "Express.js" , "JWT" , "Firebase"],
+      links: {
+        github: "https://github.com/Shafiul-Islam-Shatak/Masala-Manager",
+        demo: "https://masala-manager.web.app",
+      },
+      image: masalaManager,
+      featured: true,
+    },
+    {
+      title: "Employee Management Platform",
+      description:
+        "This Project is based on a Company employee management system. There are 3 roles in this site. Employee , HR and Admin. Employee can see his task and upload his task, and can see payment history, HR can pay his employee. HR can approve a employee after hiring. Admin can fire and employee and others",
+      tags: ["ReactJS", "Noje.js", "MongoDB" , "Express.js" , "JWT" , "Firebase"],
+      links: {
+        github: "https://github.com/Shafiul-Islam-Shatak/Associate-Pulse",
+        demo: "https://associate-pulse.web.app",
+      },
+      image: associatePulse,
       featured: true,
     },
   ];
 
   return (
-    <div className="pt-40 min-h-screen bg-[#0f1629] p-8 text-slate-100">
-      <div className="max-w-7xl mx-auto space-y-12">
+    <div className="pt-40 min-h-screen bg-[#0f1629] p-8 text-slate-100 ">
+      <div className="max-w-7xl mx-auto space-y-12 mb-10">
         {projects.map((project, index) => (
           <div
             key={index}
@@ -98,6 +123,8 @@ const ProjectShowcase = () => {
           </div>
         ))}
       </div>
+
+     
     </div>
   );
 };
