@@ -27,7 +27,23 @@ module.exports = {
   			md: 'calc(var(--radius) - 2px)',
   			sm: 'calc(var(--radius) - 4px)'
   		},
+  		fontFamily: {
+  			display: ['Lexend', 'sans-serif'],
+  			sans: ['Inter', 'system-ui', 'sans-serif'],
+  			mono: ['"JetBrains Mono"', 'monospace']
+  		},
   		colors: {
+  			hs: {
+  				ink: '#070B18',
+  				night: '#0C1226',
+  				panel: '#121A33',
+  				orange: '#FF7A59',
+  				flame: '#FF5C35',
+  				violet: '#8B5CF6',
+  				teal: '#2DD4BF',
+  				sky: '#60A5FA',
+  				mist: '#C7D2FE'
+  			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

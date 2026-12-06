@@ -1,41 +1,32 @@
-import React, { useState } from "react";
-import Hero from "./components/Hero";
 import "./assets/css/index.css";
-import Header from "./components/Header";
-import Skills from "./components/Skills";
-import Experience from "./components/Experience";
-import Education from "./components/Education";
-import Contact from "./components/Contact";
-import Projects from "./components/Projects";
-import { Route, Routes } from "react-router-dom";
+import Nav from "./sections/Nav";
+import Hero from "./sections/Hero";
+import About from "./sections/About";
+import Themes from "./sections/Themes";
+import Skills from "./sections/Skills";
+import Experience from "./sections/Experience";
+import Projects from "./sections/Projects";
+import Contact from "./sections/Contact";
+import Cursor from "./sections/Cursor";
+import useScrollAnimations from "./lib/useScrollAnimations";
 
+// Single-page portfolio. All text and links are in src/data/portfolio.js.
 export default function App() {
-  const [isOnePage, setIsOnePage] = useState(false); // Toggle state
+  useScrollAnimations();
 
   return (
     <>
-      <Header />
-      {/* Conditional Rendering */}
-      {isOnePage ? (
-        // One-Page Mode: Render all components together
-        <>
-          <Hero />
-          <Skills />
-          {/* <Experience /> */}
-          <Education />
-          <Contact />
-        </>
-      ) : (
-        // Router Mode: Use routes for navigation
-        <Routes>
-          <Route path="/" element={<Hero />} />
-          <Route path="/skills" element={<Skills />} />
-          {/* <Route path="/experience" element={<Experience />} /> */}
-          <Route path="/education" element={<Education />} />
-          <Route path="/contact" element={<Contact />} />
-          <Route path="/projects" element={<Projects />} />
-        </Routes>
-      )}
+      <Cursor />
+      <Nav />
+      <main>
+        <Hero />
+        <About />
+        <Themes />
+        <Skills />
+        <Experience />
+        <Projects />
+        <Contact />
+      </main>
     </>
   );
 }
